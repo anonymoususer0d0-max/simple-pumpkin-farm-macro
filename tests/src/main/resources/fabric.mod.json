@@ -1,0 +1,16 @@
+{
+  "schemaVersion": 1,
+  "id": "${mod_id}",
+  "version": "${version}",
+  "name": "${mod_name}",
+  "description": "${mod_description}",
+  "entrypoints": {
+    "client": [
+      "com.farmautomod.FarmAutoModClient"
+    ]
+  },
+  "depends": {
+    "fabricloader": "*",
+    "fabric": "*"
+  }
+}
